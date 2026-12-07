@@ -1,5 +1,3 @@
-"""Local Coding AI Assistant — Gradio 6 + Ollama."""
-
 import os
 from typing import Iterator
 
